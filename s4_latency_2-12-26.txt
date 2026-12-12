@@ -1,0 +1,8 @@
+================================================================================
+ [SCRIPT 4 DASHBOARD LATENCY REPORT] Session: 02-12-26_10-36-54
+   Updates Synced  : 108 (Latest Capture: 86)
+   Sync Read Time  : Avg 11.9 ms | Min 2.5 ms | Max 210.9 ms
+   Ingest Lag      : Avg 959 ms | Min 22 ms | Max 6993 ms
+   API /api/state  : 448 reqs | Avg 1.86 ms | Min 0.93 ms | Max 15.20 ms
+   Frame Serving   : 123 reqs | Avg 0.22 ms | Min 0.13 ms | Max 5.13 ms
+================================================================================

@@ -1,0 +1,99 @@
+================================================================================
+ [RAW UPLOAD LATENCY REPORT] Session: 02-12-26_11-14-02
+   Destination     : /upload/Transmit_complete_data/raw/02-12-26_11-14-02
+   Files Uploaded  : 87 / 87 (631.72 MB total) | Workers: 3
+   Wall Batch Time : 1411.671 s (overall: 3.58 Mbps / 0.45 MB/s)
+   Per-File Time   : Avg 39.759 s (39759 ms) | Min 3.994 s | Max 138.971 s
+--------------------------------------------------------------------------------
+   File Name                                  |     Size | Latency (ms / s)    | Speed (Mbps | MB/s)
+--------------------------------------------------------------------------------
+   DJI_0002.JPG.jpg                           |  0.82 MB |  3994 ms (3.994s)   |   1.65 Mbps |  0.21 MB/s
+   DJI_0004.JPG                               |  7.35 MB | 19810 ms (19.810s)  |   2.97 Mbps |  0.37 MB/s
+   DJI_0005.JPG                               |  7.27 MB | 15640 ms (15.640s)  |   3.72 Mbps |  0.46 MB/s
+   DJI_0006.JPG                               |  7.34 MB | 17383 ms (17.383s)  |   3.38 Mbps |  0.42 MB/s
+   DJI_0007.JPG                               |  7.36 MB | 17559 ms (17.559s)  |   3.35 Mbps |  0.42 MB/s
+   DJI_0002.JPG                               |  7.26 MB | 76880 ms (76.880s)  |   0.76 Mbps |  0.09 MB/s
+   DJI_0008.JPG                               |  7.34 MB | 26032 ms (26.032s)  |   2.26 Mbps |  0.28 MB/s
+   DJI_0003.JPG                               |  7.28 MB | 114861 ms (114.861s) |   0.51 Mbps |  0.06 MB/s
+   DJI_0010.JPG                               |  7.07 MB | 25790 ms (25.790s)  |   2.19 Mbps |  0.27 MB/s
+   DJI_0012.JPG                               |  7.29 MB | 31658 ms (31.658s)  |   1.84 Mbps |  0.23 MB/s
+   DJI_0009.JPG                               |  7.34 MB | 110159 ms (110.159s) |   0.53 Mbps |  0.07 MB/s
+   DJI_0013.JPG                               |  7.27 MB | 54322 ms (54.322s)  |   1.07 Mbps |  0.13 MB/s
+   DJI_0015.JPG                               |  7.22 MB | 41153 ms (41.153s)  |   1.40 Mbps |  0.18 MB/s
+   DJI_0011.JPG                               |  7.34 MB | 138971 ms (138.971s) |   0.42 Mbps |  0.05 MB/s
+   DJI_0016.JPG                               |  7.24 MB | 26661 ms (26.661s)  |   2.17 Mbps |  0.27 MB/s
+   DJI_0018.JPG                               |  7.26 MB | 31750 ms (31.750s)  |   1.83 Mbps |  0.23 MB/s
+   DJI_0014.JPG                               |  7.30 MB | 130571 ms (130.571s) |   0.45 Mbps |  0.06 MB/s
+   DJI_0019.JPG                               |  7.19 MB | 19152 ms (19.152s)  |   3.00 Mbps |  0.38 MB/s
+   DJI_0017.JPG                               |  7.17 MB | 96278 ms (96.278s)  |   0.60 Mbps |  0.07 MB/s
+   DJI_0021.JPG                               |  7.14 MB | 33323 ms (33.323s)  |   1.71 Mbps |  0.21 MB/s
+   DJI_0023.JPG                               |  7.16 MB | 34239 ms (34.239s)  |   1.67 Mbps |  0.21 MB/s
+   DJI_0024.JPG                               |  7.17 MB | 17216 ms (17.216s)  |   3.33 Mbps |  0.42 MB/s
+   DJI_0025.JPG                               |  7.21 MB | 13716 ms (13.716s)  |   4.21 Mbps |  0.53 MB/s
+   DJI_0020.JPG                               |  7.50 MB | 122318 ms (122.318s) |   0.49 Mbps |  0.06 MB/s
+   DJI_0026.JPG                               |  7.22 MB | 15761 ms (15.761s)  |   3.66 Mbps |  0.46 MB/s
+   DJI_0028.JPG                               |  7.33 MB | 13541 ms (13.541s)  |   4.33 Mbps |  0.54 MB/s
+   DJI_0029.JPG                               |  7.36 MB | 17010 ms (17.010s)  |   3.46 Mbps |  0.43 MB/s
+   DJI_0022.JPG                               |  7.22 MB | 128344 ms (128.344s) |   0.45 Mbps |  0.06 MB/s
+   DJI_0030.JPG                               |  7.36 MB | 21119 ms (21.119s)  |   2.79 Mbps |  0.35 MB/s
+   DJI_0032.JPG                               |  7.36 MB | 20382 ms (20.382s)  |   2.89 Mbps |  0.36 MB/s
+   DJI_0027.JPG                               |  7.28 MB | 88566 ms (88.566s)  |   0.66 Mbps |  0.08 MB/s
+   DJI_0033.JPG                               |  7.34 MB | 17630 ms (17.630s)  |   3.33 Mbps |  0.42 MB/s
+   DJI_0031.JPG                               |  7.14 MB | 81846 ms (81.846s)  |   0.70 Mbps |  0.09 MB/s
+   DJI_0035.JPG                               |  7.22 MB | 21226 ms (21.226s)  |   2.72 Mbps |  0.34 MB/s
+   DJI_0036.JPG                               |  7.25 MB | 23002 ms (23.002s)  |   2.52 Mbps |  0.32 MB/s
+   DJI_0037.JPG                               |  7.28 MB | 50918 ms (50.918s)  |   1.14 Mbps |  0.14 MB/s
+   DJI_0038.JPG                               |  7.29 MB | 27880 ms (27.880s)  |   2.09 Mbps |  0.26 MB/s
+   DJI_0034.JPG                               |  7.36 MB | 77315 ms (77.315s)  |   0.76 Mbps |  0.10 MB/s
+   DJI_0039.JPG                               |  7.27 MB | 29071 ms (29.071s)  |   2.00 Mbps |  0.25 MB/s
+   DJI_0042.JPG                               |  7.46 MB | 19604 ms (19.604s)  |   3.05 Mbps |  0.38 MB/s
+   DJI_0043.JPG                               |  7.20 MB | 21186 ms (21.186s)  |   2.72 Mbps |  0.34 MB/s
+   DJI_0040.JPG                               |  7.30 MB | 71207 ms (71.207s)  |   0.82 Mbps |  0.10 MB/s
+   DJI_0044.JPG                               |  7.13 MB | 14722 ms (14.722s)  |   3.88 Mbps |  0.48 MB/s
+   DJI_0046.JPG                               |  7.36 MB | 13842 ms (13.842s)  |   4.25 Mbps |  0.53 MB/s
+   DJI_0041.JPG                               |  7.49 MB | 100405 ms (100.405s) |   0.60 Mbps |  0.07 MB/s
+   DJI_0047.JPG                               |  7.21 MB | 31725 ms (31.725s)  |   1.82 Mbps |  0.23 MB/s
+   DJI_0045.JPG                               |  7.27 MB | 57032 ms (57.032s)  |   1.02 Mbps |  0.13 MB/s
+   DJI_0048.JPG                               |  7.36 MB | 45275 ms (45.275s)  |   1.30 Mbps |  0.16 MB/s
+   DJI_0049.JPG                               |  7.42 MB | 34248 ms (34.248s)  |   1.73 Mbps |  0.22 MB/s
+   DJI_0052.JPG                               |  7.31 MB | 19859 ms (19.859s)  |   2.95 Mbps |  0.37 MB/s
+   DJI_0053.JPG                               |  7.32 MB | 17516 ms (17.516s)  |   3.34 Mbps |  0.42 MB/s
+   DJI_0051.JPG                               |  7.35 MB | 64323 ms (64.323s)  |   0.91 Mbps |  0.11 MB/s
+   DJI_0054.JPG                               |  7.28 MB | 14612 ms (14.612s)  |   3.99 Mbps |  0.50 MB/s
+   DJI_0056.JPG                               |  7.42 MB | 13956 ms (13.956s)  |   4.26 Mbps |  0.53 MB/s
+   DJI_0050.JPG                               |  7.39 MB | 112135 ms (112.135s) |   0.53 Mbps |  0.07 MB/s
+   DJI_0057.JPG                               |  7.39 MB | 13520 ms (13.520s)  |   4.37 Mbps |  0.55 MB/s
+   DJI_0059.JPG                               |  7.41 MB | 19531 ms (19.531s)  |   3.04 Mbps |  0.38 MB/s
+   DJI_0060.JPG                               |  7.30 MB | 13949 ms (13.949s)  |   4.19 Mbps |  0.52 MB/s
+   DJI_0061.JPG                               |  7.22 MB | 15019 ms (15.019s)  |   3.85 Mbps |  0.48 MB/s
+   DJI_0062.JPG                               |  7.46 MB | 14591 ms (14.591s)  |   4.09 Mbps |  0.51 MB/s
+   DJI_0063.JPG                               |  7.38 MB | 13143 ms (13.143s)  |   4.49 Mbps |  0.56 MB/s
+   DJI_0064.JPG                               |  7.39 MB | 14762 ms (14.762s)  |   4.01 Mbps |  0.50 MB/s
+   DJI_0065.JPG                               |  7.52 MB | 15784 ms (15.784s)  |   3.81 Mbps |  0.48 MB/s
+   DJI_0055.JPG                               |  7.44 MB | 138078 ms (138.078s) |   0.43 Mbps |  0.05 MB/s
+   DJI_0066.JPG                               |  7.46 MB | 16582 ms (16.582s)  |   3.60 Mbps |  0.45 MB/s
+   DJI_0058.JPG                               |  7.43 MB | 18381 ms (18.381s)  |   3.23 Mbps |  0.40 MB/s
+   DJI_0067.JPG                               |  7.17 MB | 35583 ms (35.583s)  |   1.61 Mbps |  0.20 MB/s
+   DJI_0069.JPG                               |  7.41 MB | 17499 ms (17.499s)  |   3.39 Mbps |  0.42 MB/s
+   DJI_0071.JPG                               |  7.33 MB | 21548 ms (21.548s)  |   2.72 Mbps |  0.34 MB/s
+   DJI_0070.JPG                               |  7.53 MB | 21955 ms (21.955s)  |   2.74 Mbps |  0.34 MB/s
+   DJI_0072.JPG                               |  7.28 MB | 16372 ms (16.372s)  |   3.56 Mbps |  0.44 MB/s
+   DJI_0073.JPG                               |  7.72 MB | 28877 ms (28.877s)  |   2.14 Mbps |  0.27 MB/s
+   DJI_0074.JPG                               |  7.42 MB | 23093 ms (23.093s)  |   2.57 Mbps |  0.32 MB/s
+   DJI_0075.JPG                               |  7.32 MB | 24696 ms (24.696s)  |   2.37 Mbps |  0.30 MB/s
+   DJI_0076.JPG                               |  7.34 MB | 23736 ms (23.736s)  |   2.47 Mbps |  0.31 MB/s
+   DJI_0077.JPG                               |  7.35 MB | 23954 ms (23.954s)  |   2.45 Mbps |  0.31 MB/s
+   DJI_0068.JPG                               |  7.56 MB | 69130 ms (69.130s)  |   0.87 Mbps |  0.11 MB/s
+   DJI_0078.JPG                               |  7.39 MB | 31454 ms (31.454s)  |   1.88 Mbps |  0.23 MB/s
+   DJI_0079.JPG                               |  7.36 MB | 29661 ms (29.661s)  |   1.98 Mbps |  0.25 MB/s
+   DJI_0081.JPG                               |  7.45 MB | 32197 ms (32.197s)  |   1.85 Mbps |  0.23 MB/s
+   DJI_0082.JPG                               |  7.50 MB | 23643 ms (23.643s)  |   2.54 Mbps |  0.32 MB/s
+   DJI_0083.JPG                               |  7.50 MB | 24302 ms (24.302s)  |   2.47 Mbps |  0.31 MB/s
+   DJI_0084.JPG                               |  7.53 MB | 26539 ms (26.539s)  |   2.27 Mbps |  0.28 MB/s
+   DJI_0085.JPG                               |  7.47 MB | 17290 ms (17.290s)  |   3.46 Mbps |  0.43 MB/s
+   DJI_0087.JPG                               |  7.40 MB | 20551 ms (20.551s)  |   2.88 Mbps |  0.36 MB/s
+   DJI_0086.JPG                               |  7.46 MB | 32424 ms (32.424s)  |   1.84 Mbps |  0.23 MB/s
+   DJI_0080.JPG                               |  7.39 MB | 116490 ms (116.490s) |   0.51 Mbps |  0.06 MB/s
+================================================================================
+
+[SUCCESS] All raw files are on the server.

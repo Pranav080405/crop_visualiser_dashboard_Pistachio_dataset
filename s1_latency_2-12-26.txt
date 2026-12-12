@@ -1,0 +1,148 @@
+================================================================================
+  SCRIPT 1: LOCAL EDGE PROCESSING ONLY (NO SFTP, NO CLOUDFLARE)
+================================================================================
+Image folder    : /home/pi4b/PiProjects/crop_seg/pistachio_dataset/images_nadir_RGB
+Session (TS)    : 02-12-26_11-13-57
+Local Save Path : /home/pi4b/PiProjects/crop_seg/processed_local/02-12-26_11-13-57
+KML Geofence    : pista.kml (/home/pi4b/PiProjects/crop_seg/weights&kml/pista.kml)
+================================================================================
+
+[YOLO] Loaded weights from: /home/pi4b/PiProjects/crop_seg/weights&kml/segment_best.pt
+[KML ENTRY] Entered KML boundary at DJI_0002.
+[PROC #1] DJI_0002 saved locally in 10.10s
+[KML TURNAROUND / STANDBY] DJI_0002.JPG outside KML boundary (1 frames) -> skipping capture during turn.
+[PROC #2] DJI_0003 saved locally in 3.03s
+[PROC #3] DJI_0004 saved locally in 3.33s
+[PROC #4] DJI_0005 saved locally in 3.41s
+[PROC #5] DJI_0006 saved locally in 3.66s
+[PROC #6] DJI_0007 saved locally in 3.83s
+[PROC #7] DJI_0008 saved locally in 3.56s
+[PROC #8] DJI_0009 saved locally in 3.53s
+[PROC #9] DJI_0010 saved locally in 3.54s
+[PROC #10] DJI_0011 saved locally in 3.75s
+[PROC #11] DJI_0012 saved locally in 3.58s
+[PROC #12] DJI_0013 saved locally in 3.69s
+[PROC #13] DJI_0014 saved locally in 3.72s
+[PROC #14] DJI_0015 saved locally in 3.63s
+[PROC #15] DJI_0016 saved locally in 3.63s
+[PROC #16] DJI_0017 saved locally in 3.51s
+[PROC #17] DJI_0018 saved locally in 3.56s
+[PROC #18] DJI_0019 saved locally in 3.55s
+[PROC #19] DJI_0020 saved locally in 3.73s
+[PROC #20] DJI_0021 saved locally in 3.70s
+[PROC #21] DJI_0022 saved locally in 3.71s
+[PROC #22] DJI_0023 saved locally in 3.80s
+[PROC #23] DJI_0024 saved locally in 3.80s
+[PROC #24] DJI_0025 saved locally in 3.71s
+[PROC #25] DJI_0026 saved locally in 3.68s
+[PROC #26] DJI_0027 saved locally in 3.73s
+[PROC #27] DJI_0028 saved locally in 3.86s
+[PROC #28] DJI_0029 saved locally in 3.82s
+[PROC #29] DJI_0030 saved locally in 3.81s
+[PROC #30] DJI_0031 saved locally in 3.88s
+[PROC #31] DJI_0032 saved locally in 3.84s
+[PROC #32] DJI_0033 saved locally in 3.89s
+[PROC #33] DJI_0034 saved locally in 3.73s
+[PROC #34] DJI_0035 saved locally in 3.76s
+[PROC #35] DJI_0036 saved locally in 3.91s
+[PROC #36] DJI_0037 saved locally in 3.75s
+[PROC #37] DJI_0038 saved locally in 3.75s
+[PROC #38] DJI_0039 saved locally in 3.81s
+[PROC #39] DJI_0040 saved locally in 3.76s
+[PROC #40] DJI_0041 saved locally in 3.74s
+[PROC #41] DJI_0042 saved locally in 3.70s
+[PROC #42] DJI_0043 saved locally in 3.76s
+[PROC #43] DJI_0044 saved locally in 3.98s
+[PROC #44] DJI_0045 saved locally in 3.83s
+[PROC #45] DJI_0046 saved locally in 3.79s
+[PROC #46] DJI_0047 saved locally in 3.82s
+[PROC #47] DJI_0048 saved locally in 3.89s
+[PROC #48] DJI_0049 saved locally in 3.74s
+[PROC #49] DJI_0050 saved locally in 3.72s
+[PROC #50] DJI_0051 saved locally in 3.76s
+[PROC #51] DJI_0052 saved locally in 3.81s
+[PROC #52] DJI_0053 saved locally in 3.84s
+[PROC #53] DJI_0054 saved locally in 3.84s
+[PROC #54] DJI_0055 saved locally in 3.80s
+[PROC #55] DJI_0056 saved locally in 3.75s
+[PROC #56] DJI_0057 saved locally in 3.81s
+[PROC #57] DJI_0058 saved locally in 3.77s
+[PROC #58] DJI_0059 saved locally in 3.80s
+[PROC #59] DJI_0060 saved locally in 3.85s
+[PROC #60] DJI_0061 saved locally in 3.75s
+[PROC #61] DJI_0062 saved locally in 3.67s
+[PROC #62] DJI_0063 saved locally in 3.73s
+[PROC #63] DJI_0064 saved locally in 3.72s
+[PROC #64] DJI_0065 saved locally in 3.62s
+[PROC #65] DJI_0066 saved locally in 3.80s
+[PROC #66] DJI_0067 saved locally in 3.90s
+[PROC #67] DJI_0068 saved locally in 3.85s
+[PROC #68] DJI_0069 saved locally in 3.79s
+[PROC #69] DJI_0070 saved locally in 3.74s
+[PROC #70] DJI_0071 saved locally in 3.72s
+[PROC #71] DJI_0072 saved locally in 3.69s
+[PROC #72] DJI_0073 saved locally in 3.76s
+[PROC #73] DJI_0074 saved locally in 3.65s
+[PROC #74] DJI_0075 saved locally in 3.63s
+[PROC #75] DJI_0076 saved locally in 3.77s
+[PROC #76] DJI_0077 saved locally in 3.70s
+[PROC #77] DJI_0078 saved locally in 3.65s
+[PROC #78] DJI_0079 saved locally in 3.65s
+[PROC #79] DJI_0080 saved locally in 3.73s
+[PROC #80] DJI_0081 saved locally in 3.67s
+[PROC #81] DJI_0082 saved locally in 3.69s
+[PROC #82] DJI_0083 saved locally in 3.82s
+[PROC #83] DJI_0084 saved locally in 3.75s
+[PROC #84] DJI_0085 saved locally in 3.64s
+[PROC #85] DJI_0086 saved locally in 3.70s
+[PROC #86] DJI_0087 saved locally in 3.78s
+[SORTIE] No new capture for 30s -> sortie complete.
+[ORTHO] 1/5 READING METADATA (86 images)
+[meta] 86 images with GPS, 86 with IMU angles, focal = 0.636 x width (3483 px at full res)
+[meta] median pitch -89.9 deg -> nadir pitch value set to -90
+[frame] UTM zone 30N (EPSG:32630), local origin E 341400 N 4589700 Z 798
+[ORTHO] 1/5 FEATURES AND MATCHING
+[features] 25/86
+[features] 50/86
+[features] 75/86
+[features] 86/86
+[pairs] 563 candidate pairs from GPS neighbourhoods
+[match] 100/563 pairs, 99 verified (19s)
+[match] 200/563 pairs, 199 verified (38s)
+[match] 300/563 pairs, 299 verified (58s)
+[match] 400/563 pairs, 399 verified (77s)
+[match] 500/563 pairs, 498 verified (97s)
+[match] verified 561/563 pairs
+[yaw] direction-consistency cost: as-is 0.014, best 0.012 (sign +1, offset +4 deg)
+[tracks] 15000 tracks, 77774 observations (mean length 5.2)
+[ORTHO] 2/5 BUNDLE ADJUSTMENT AND SPARSE POINT CLOUD
+[sfm] prior-pose reprojection error: median 21.0 px, 14929/15000 tie points with sufficient triangulation angle
+[BA] robust cost 2.098e+07 -> 5.452e+05 in 27 iterations, median reproj 0.22 px, focal x1.0587, common rotation correction 2.73 deg
+[sfm] stage 1: 86 cameras, 14848 points, 74500 obs, median reproj 0.22 px
+[BA] robust cost 1.084e+04 -> 7266 in 12 iterations, median reproj 0.18 px, focal x0.9942, common rotation correction 2.67 deg
+[sfm] stage 2: 86 cameras, 14776 points, 74042 obs, median reproj 0.18 px
+[sfm] active cameras 86/86, sparse points 14770
+[sfm] GPS correction (mean abs, m): E 1.49  N 0.91  Z 0.46
+[sfm] focal scale vs. EXIF: x0.9942, median camera height above surface: 50.9 m
+[ORTHO] 3/5 DENSE STEREO AND DEM
+[grid] area 322 x 234 m | DEM cell 16.7 cm (1926 x 1395) | ortho GSD 5.02 cm/px (6418 x 4650)
+[dense] 97 stereo pairs selected
+[dense] 20/97 pairs (20 ok, 18s)
+[dense] 40/97 pairs (40 ok, 36s)
+[dense] 60/97 pairs (60 ok, 53s)
+[dense] 80/97 pairs (80 ok, 72s)
+[dense] 97/97 pairs (97 ok, 87s)
+[dem] dense coverage 54.2% of cells, surface range -61.5 .. -41.3 m (local frame)
+[ORTHO] 4/5 ORTHORECTIFICATION (incremental)
+[ortho] 10/86 tiles processed; 10 contributed
+[ortho] 20/86 tiles processed; 20 contributed
+[ortho] 30/86 tiles processed; 30 contributed
+[ortho] 40/86 tiles processed; 40 contributed
+[ortho] 50/86 tiles processed; 50 contributed
+[ortho] 60/86 tiles processed; 60 contributed
+[ortho] 70/86 tiles processed; 70 contributed
+[ortho] 80/86 tiles processed; 80 contributed
+[ortho] 86/86 tiles processed; 86 contributed
+[ORTHO] 5/5 SEAMS, BLENDING AND EXPORT
+[blend] Exposure mismatch: 11.82% -> 8.92%
+Killed
