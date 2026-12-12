@@ -1,0 +1,1955 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+    <Document id="471">
+        <Folder id="472">
+            <Style id="475">
+                <IconStyle id="476">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.3</scale>
+                    <heading>0</heading>
+                    <Icon id="477">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="480">
+                <IconStyle id="481">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.3</scale>
+                    <heading>0</heading>
+                    <Icon id="482">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="485">
+                <IconStyle id="486">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.3</scale>
+                    <heading>0</heading>
+                    <Icon id="487">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="490">
+                <IconStyle id="491">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.3</scale>
+                    <heading>0</heading>
+                    <Icon id="492">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="495">
+                <IconStyle id="496">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.3</scale>
+                    <heading>0</heading>
+                    <Icon id="497">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Ground Control Points</name>
+            <Placemark id="474">
+                <name>GCP 1</name>
+                <description>GCP ID: 1
+Easting: 341464.512 m
+Northing: 4589758.163 m
+Elevation: 806.48 m</description>
+                <styleUrl>#475</styleUrl>
+                <Point id="473">
+                    <coordinates>-4.897790721099942,41.44375522029711,806.48</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="479">
+                <name>GCP 2</name>
+                <description>GCP ID: 2
+Easting: 341473.238 m
+Northing: 4589715.375 m
+Elevation: 806.336 m</description>
+                <styleUrl>#480</styleUrl>
+                <Point id="478">
+                    <coordinates>-4.897675092467639,41.44337174019184,806.336</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="484">
+                <name>GCP 3</name>
+                <description>GCP ID: 3
+Easting: 341376.182 m
+Northing: 4589668.548 m
+Elevation: 806.574 m</description>
+                <styleUrl>#485</styleUrl>
+                <Point id="483">
+                    <coordinates>-4.898824013799696,41.44293100876065,806.574</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="489">
+                <name>GCP 4</name>
+                <description>GCP ID: 4
+Easting: 341376.762 m
+Northing: 4589714.903 m
+Elevation: 806.459 m</description>
+                <styleUrl>#490</styleUrl>
+                <Point id="488">
+                    <coordinates>-4.898829244325284,41.44334843825758,806.459</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="494">
+                <name>GCP 5</name>
+                <description>GCP ID: 5
+Easting: 341431.232 m
+Northing: 4589711.662 m
+Elevation: 806.422 m</description>
+                <styleUrl>#495</styleUrl>
+                <Point id="493">
+                    <coordinates>-4.89817669399072,41.443330019377086,806.422</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="498">
+            <Style id="501">
+                <IconStyle id="502">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="503">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="506">
+                <IconStyle id="507">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="508">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="511">
+                <IconStyle id="512">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="513">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="516">
+                <IconStyle id="517">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="518">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="521">
+                <IconStyle id="522">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="523">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="526">
+                <IconStyle id="527">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="528">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="531">
+                <IconStyle id="532">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="533">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="536">
+                <IconStyle id="537">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="538">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="541">
+                <IconStyle id="542">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="543">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="546">
+                <IconStyle id="547">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="548">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="551">
+                <IconStyle id="552">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="553">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="556">
+                <IconStyle id="557">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="558">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="561">
+                <IconStyle id="562">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="563">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="566">
+                <IconStyle id="567">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="568">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="571">
+                <IconStyle id="572">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="573">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="576">
+                <IconStyle id="577">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="578">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="581">
+                <IconStyle id="582">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="583">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="586">
+                <IconStyle id="587">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="588">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="591">
+                <IconStyle id="592">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="593">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="596">
+                <IconStyle id="597">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="598">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="601">
+                <IconStyle id="602">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="603">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="606">
+                <IconStyle id="607">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="608">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="611">
+                <IconStyle id="612">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="613">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="616">
+                <IconStyle id="617">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="618">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="621">
+                <IconStyle id="622">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="623">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="626">
+                <IconStyle id="627">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="628">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="631">
+                <IconStyle id="632">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="633">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="636">
+                <IconStyle id="637">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="638">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="641">
+                <IconStyle id="642">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="643">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="646">
+                <IconStyle id="647">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="648">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="651">
+                <IconStyle id="652">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="653">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="656">
+                <IconStyle id="657">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="658">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="661">
+                <IconStyle id="662">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="663">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="666">
+                <IconStyle id="667">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="668">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="671">
+                <IconStyle id="672">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="673">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="676">
+                <IconStyle id="677">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="678">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="681">
+                <IconStyle id="682">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="683">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="686">
+                <IconStyle id="687">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="688">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="691">
+                <IconStyle id="692">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="693">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="696">
+                <IconStyle id="697">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="698">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="701">
+                <IconStyle id="702">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="703">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="706">
+                <IconStyle id="707">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="708">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="711">
+                <IconStyle id="712">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="713">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="716">
+                <IconStyle id="717">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="718">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="721">
+                <IconStyle id="722">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="723">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="726">
+                <IconStyle id="727">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="728">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="731">
+                <IconStyle id="732">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="733">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="736">
+                <IconStyle id="737">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="738">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="741">
+                <IconStyle id="742">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="743">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="746">
+                <IconStyle id="747">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="748">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="751">
+                <IconStyle id="752">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="753">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="756">
+                <IconStyle id="757">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="758">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="761">
+                <IconStyle id="762">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="763">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="766">
+                <IconStyle id="767">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="768">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="771">
+                <IconStyle id="772">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="773">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="776">
+                <IconStyle id="777">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="778">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="781">
+                <IconStyle id="782">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="783">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="786">
+                <IconStyle id="787">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="788">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="791">
+                <IconStyle id="792">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="793">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="796">
+                <IconStyle id="797">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="798">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="801">
+                <IconStyle id="802">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="803">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="806">
+                <IconStyle id="807">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="808">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="811">
+                <IconStyle id="812">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="813">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="816">
+                <IconStyle id="817">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="818">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="821">
+                <IconStyle id="822">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="823">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="826">
+                <IconStyle id="827">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="828">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="831">
+                <IconStyle id="832">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="833">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="836">
+                <IconStyle id="837">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="838">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="841">
+                <IconStyle id="842">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="843">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="846">
+                <IconStyle id="847">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="848">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="851">
+                <IconStyle id="852">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="853">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="856">
+                <IconStyle id="857">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="858">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="861">
+                <IconStyle id="862">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="863">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="866">
+                <IconStyle id="867">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="868">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="871">
+                <IconStyle id="872">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="873">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="876">
+                <IconStyle id="877">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="878">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="881">
+                <IconStyle id="882">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="883">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="886">
+                <IconStyle id="887">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="888">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="891">
+                <IconStyle id="892">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="893">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="896">
+                <IconStyle id="897">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="898">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="901">
+                <IconStyle id="902">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="903">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="906">
+                <IconStyle id="907">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="908">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="911">
+                <IconStyle id="912">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="913">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="916">
+                <IconStyle id="917">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="918">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="921">
+                <IconStyle id="922">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="923">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="926">
+                <IconStyle id="927">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.65</scale>
+                    <heading>0</heading>
+                    <Icon id="928">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Nadir Image Camera Positions</name>
+            <Placemark id="500">
+                <name>DJI_0002 (1).JPG</name>
+                <description>Image: DJI_0002 (1).JPG
+Latitude: 41.444012416666666
+Longitude: -4.897391444444444</description>
+                <styleUrl>#501</styleUrl>
+                <Point id="499">
+                    <coordinates>-4.897391444444444,41.444012416666666,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="505">
+                <name>DJI_0003.JPG</name>
+                <description>Image: DJI_0003.JPG
+Latitude: 41.44398994444444
+Longitude: -4.8974316388888885</description>
+                <styleUrl>#506</styleUrl>
+                <Point id="504">
+                    <coordinates>-4.8974316388888885,41.44398994444444,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="510">
+                <name>DJI_0004.JPG</name>
+                <description>Image: DJI_0004.JPG
+Latitude: 41.443939666666665
+Longitude: -4.897571305555555</description>
+                <styleUrl>#511</styleUrl>
+                <Point id="509">
+                    <coordinates>-4.897571305555555,41.443939666666665,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="515">
+                <name>DJI_0005.JPG</name>
+                <description>Image: DJI_0005.JPG
+Latitude: 41.443891361111106
+Longitude: -4.89770625</description>
+                <styleUrl>#516</styleUrl>
+                <Point id="514">
+                    <coordinates>-4.89770625,41.443891361111106,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="520">
+                <name>DJI_0006.JPG</name>
+                <description>Image: DJI_0006.JPG
+Latitude: 41.443861194444445
+Longitude: -4.897792444444444</description>
+                <styleUrl>#521</styleUrl>
+                <Point id="519">
+                    <coordinates>-4.897792444444444,41.443861194444445,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="525">
+                <name>DJI_0007.JPG</name>
+                <description>Image: DJI_0007.JPG
+Latitude: 41.44381597222222
+Longitude: -4.897922083333333</description>
+                <styleUrl>#526</styleUrl>
+                <Point id="524">
+                    <coordinates>-4.897922083333333,41.44381597222222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="530">
+                <name>DJI_0008.JPG</name>
+                <description>Image: DJI_0008.JPG
+Latitude: 41.44376916666666
+Longitude: -4.89805636111111</description>
+                <styleUrl>#531</styleUrl>
+                <Point id="529">
+                    <coordinates>-4.89805636111111,41.44376916666666,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="535">
+                <name>DJI_0009.JPG</name>
+                <description>Image: DJI_0009.JPG
+Latitude: 41.44373952777777
+Longitude: -4.898142805555555</description>
+                <styleUrl>#536</styleUrl>
+                <Point id="534">
+                    <coordinates>-4.898142805555555,41.44373952777777,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="540">
+                <name>DJI_0010.JPG</name>
+                <description>Image: DJI_0010.JPG
+Latitude: 41.44369202777777
+Longitude: -4.898277833333333</description>
+                <styleUrl>#541</styleUrl>
+                <Point id="539">
+                    <coordinates>-4.898277833333333,41.44369202777777,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="545">
+                <name>DJI_0011.JPG</name>
+                <description>Image: DJI_0011.JPG
+Latitude: 41.44364638888889
+Longitude: -4.898408555555555</description>
+                <styleUrl>#546</styleUrl>
+                <Point id="544">
+                    <coordinates>-4.898408555555555,41.44364638888889,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="550">
+                <name>DJI_0012.JPG</name>
+                <description>Image: DJI_0012.JPG
+Latitude: 41.44357075
+Longitude: -4.898624694444444</description>
+                <styleUrl>#551</styleUrl>
+                <Point id="549">
+                    <coordinates>-4.898624694444444,41.44357075,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="555">
+                <name>DJI_0013.JPG</name>
+                <description>Image: DJI_0013.JPG
+Latitude: 41.44352411111111
+Longitude: -4.898758249999999</description>
+                <styleUrl>#556</styleUrl>
+                <Point id="554">
+                    <coordinates>-4.898758249999999,41.44352411111111,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="560">
+                <name>DJI_0014.JPG</name>
+                <description>Image: DJI_0014.JPG
+Latitude: 41.44349313888888
+Longitude: -4.898845583333332</description>
+                <styleUrl>#561</styleUrl>
+                <Point id="559">
+                    <coordinates>-4.898845583333332,41.44349313888888,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="565">
+                <name>DJI_0015.JPG</name>
+                <description>Image: DJI_0015.JPG
+Latitude: 41.443448222222216
+Longitude: -4.898976111111111</description>
+                <styleUrl>#566</styleUrl>
+                <Point id="564">
+                    <coordinates>-4.898976111111111,41.443448222222216,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="570">
+                <name>DJI_0016.JPG</name>
+                <description>Image: DJI_0016.JPG
+Latitude: 41.443401638888886
+Longitude: -4.899111666666666</description>
+                <styleUrl>#571</styleUrl>
+                <Point id="569">
+                    <coordinates>-4.899111666666666,41.443401638888886,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="575">
+                <name>DJI_0017.JPG</name>
+                <description>Image: DJI_0017.JPG
+Latitude: 41.44337080555555
+Longitude: -4.8991976388888885</description>
+                <styleUrl>#576</styleUrl>
+                <Point id="574">
+                    <coordinates>-4.8991976388888885,41.44337080555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="580">
+                <name>DJI_0018.JPG</name>
+                <description>Image: DJI_0018.JPG
+Latitude: 41.44332619444444
+Longitude: -4.8993281388888885</description>
+                <styleUrl>#581</styleUrl>
+                <Point id="579">
+                    <coordinates>-4.8993281388888885,41.44332619444444,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="585">
+                <name>DJI_0019.JPG</name>
+                <description>Image: DJI_0019.JPG
+Latitude: 41.443280888888886
+Longitude: -4.899458305555555</description>
+                <styleUrl>#586</styleUrl>
+                <Point id="584">
+                    <coordinates>-4.899458305555555,41.443280888888886,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="590">
+                <name>DJI_0020.JPG</name>
+                <description>Image: DJI_0020.JPG
+Latitude: 41.443249277777774
+Longitude: -4.899545166666666</description>
+                <styleUrl>#591</styleUrl>
+                <Point id="589">
+                    <coordinates>-4.899545166666666,41.443249277777774,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="595">
+                <name>DJI_0021.JPG</name>
+                <description>Image: DJI_0021.JPG
+Latitude: 41.44320575
+Longitude: -4.899667194444444</description>
+                <styleUrl>#596</styleUrl>
+                <Point id="594">
+                    <coordinates>-4.899667194444444,41.44320575,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="600">
+                <name>DJI_0022.JPG</name>
+                <description>Image: DJI_0022.JPG
+Latitude: 41.443141527777776
+Longitude: -4.899623388888888</description>
+                <styleUrl>#601</styleUrl>
+                <Point id="599">
+                    <coordinates>-4.899623388888888,41.443141527777776,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="605">
+                <name>DJI_0023.JPG</name>
+                <description>Image: DJI_0023.JPG
+Latitude: 41.44307388888888
+Longitude: -4.899576555555555</description>
+                <styleUrl>#606</styleUrl>
+                <Point id="604">
+                    <coordinates>-4.899576555555555,41.44307388888888,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="610">
+                <name>DJI_0024.JPG</name>
+                <description>Image: DJI_0024.JPG
+Latitude: 41.44300930555555
+Longitude: -4.899534138888888</description>
+                <styleUrl>#611</styleUrl>
+                <Point id="609">
+                    <coordinates>-4.899534138888888,41.44300930555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="615">
+                <name>DJI_0025.JPG</name>
+                <description>Image: DJI_0025.JPG
+Latitude: 41.443030138888886
+Longitude: -4.899459111111111</description>
+                <styleUrl>#616</styleUrl>
+                <Point id="614">
+                    <coordinates>-4.899459111111111,41.443030138888886,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="620">
+                <name>DJI_0026.JPG</name>
+                <description>Image: DJI_0026.JPG
+Latitude: 41.44308355555555
+Longitude: -4.899326749999999</description>
+                <styleUrl>#621</styleUrl>
+                <Point id="619">
+                    <coordinates>-4.899326749999999,41.44308355555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="625">
+                <name>DJI_0027.JPG</name>
+                <description>Image: DJI_0027.JPG
+Latitude: 41.44311394444444
+Longitude: -4.899240027777777</description>
+                <styleUrl>#626</styleUrl>
+                <Point id="624">
+                    <coordinates>-4.899240027777777,41.44311394444444,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="630">
+                <name>DJI_0028.JPG</name>
+                <description>Image: DJI_0028.JPG
+Latitude: 41.443158222222216
+Longitude: -4.899110666666666</description>
+                <styleUrl>#631</styleUrl>
+                <Point id="629">
+                    <coordinates>-4.899110666666666,41.443158222222216,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="635">
+                <name>DJI_0029.JPG</name>
+                <description>Image: DJI_0029.JPG
+Latitude: 41.44320258333333
+Longitude: -4.898981194444444</description>
+                <styleUrl>#636</styleUrl>
+                <Point id="634">
+                    <coordinates>-4.898981194444444,41.44320258333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="640">
+                <name>DJI_0030.JPG</name>
+                <description>Image: DJI_0030.JPG
+Latitude: 41.443248277777776
+Longitude: -4.898850944444444</description>
+                <styleUrl>#641</styleUrl>
+                <Point id="639">
+                    <coordinates>-4.898850944444444,41.443248277777776,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="645">
+                <name>DJI_0031.JPG</name>
+                <description>Image: DJI_0031.JPG
+Latitude: 41.44327875
+Longitude: -4.898764777777777</description>
+                <styleUrl>#646</styleUrl>
+                <Point id="644">
+                    <coordinates>-4.898764777777777,41.44327875,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="650">
+                <name>DJI_0032.JPG</name>
+                <description>Image: DJI_0032.JPG
+Latitude: 41.44332330555555
+Longitude: -4.89863436111111</description>
+                <styleUrl>#651</styleUrl>
+                <Point id="649">
+                    <coordinates>-4.89863436111111,41.44332330555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="655">
+                <name>DJI_0033.JPG</name>
+                <description>Image: DJI_0033.JPG
+Latitude: 41.44336908333333
+Longitude: -4.898504027777777</description>
+                <styleUrl>#656</styleUrl>
+                <Point id="654">
+                    <coordinates>-4.898504027777777,41.44336908333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="660">
+                <name>DJI_0034.JPG</name>
+                <description>Image: DJI_0034.JPG
+Latitude: 41.44339908333333
+Longitude: -4.898416833333333</description>
+                <styleUrl>#661</styleUrl>
+                <Point id="659">
+                    <coordinates>-4.898416833333333,41.44339908333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="665">
+                <name>DJI_0035.JPG</name>
+                <description>Image: DJI_0035.JPG
+Latitude: 41.44344483333333
+Longitude: -4.8982869722222215</description>
+                <styleUrl>#666</styleUrl>
+                <Point id="664">
+                    <coordinates>-4.8982869722222215,41.44344483333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="670">
+                <name>DJI_0036.JPG</name>
+                <description>Image: DJI_0036.JPG
+Latitude: 41.443489888888884
+Longitude: -4.898156027777778</description>
+                <styleUrl>#671</styleUrl>
+                <Point id="669">
+                    <coordinates>-4.898156027777778,41.443489888888884,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="675">
+                <name>DJI_0037.JPG</name>
+                <description>Image: DJI_0037.JPG
+Latitude: 41.44352086111111
+Longitude: -4.898069694444444</description>
+                <styleUrl>#676</styleUrl>
+                <Point id="674">
+                    <coordinates>-4.898069694444444,41.44352086111111,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="680">
+                <name>DJI_0038.JPG</name>
+                <description>Image: DJI_0038.JPG
+Latitude: 41.44356608333333
+Longitude: -4.897938944444444</description>
+                <styleUrl>#681</styleUrl>
+                <Point id="679">
+                    <coordinates>-4.897938944444444,41.44356608333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="685">
+                <name>DJI_0039.JPG</name>
+                <description>Image: DJI_0039.JPG
+Latitude: 41.44361158333333
+Longitude: -4.897808777777778</description>
+                <styleUrl>#686</styleUrl>
+                <Point id="684">
+                    <coordinates>-4.897808777777778,41.44361158333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="690">
+                <name>DJI_0040.JPG</name>
+                <description>Image: DJI_0040.JPG
+Latitude: 41.443657027777775
+Longitude: -4.897679472222221</description>
+                <styleUrl>#691</styleUrl>
+                <Point id="689">
+                    <coordinates>-4.897679472222221,41.443657027777775,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="695">
+                <name>DJI_0041.JPG</name>
+                <description>Image: DJI_0041.JPG
+Latitude: 41.44368741666666
+Longitude: -4.897592861111111</description>
+                <styleUrl>#696</styleUrl>
+                <Point id="694">
+                    <coordinates>-4.897592861111111,41.44368741666666,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="700">
+                <name>DJI_0042.JPG</name>
+                <description>Image: DJI_0042.JPG
+Latitude: 41.44373349999999
+Longitude: -4.897462722222222</description>
+                <styleUrl>#701</styleUrl>
+                <Point id="699">
+                    <coordinates>-4.897462722222222,41.44373349999999,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="705">
+                <name>DJI_0043.JPG</name>
+                <description>Image: DJI_0043.JPG
+Latitude: 41.44377852777777
+Longitude: -4.897331333333333</description>
+                <styleUrl>#706</styleUrl>
+                <Point id="704">
+                    <coordinates>-4.897331333333333,41.44377852777777,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="710">
+                <name>DJI_0044.JPG</name>
+                <description>Image: DJI_0044.JPG
+Latitude: 41.44378936111111
+Longitude: -4.8973003055555555</description>
+                <styleUrl>#711</styleUrl>
+                <Point id="709">
+                    <coordinates>-4.8973003055555555,41.44378936111111,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="715">
+                <name>DJI_0045.JPG</name>
+                <description>Image: DJI_0045.JPG
+Latitude: 41.44371405555555
+Longitude: -4.897284194444444</description>
+                <styleUrl>#716</styleUrl>
+                <Point id="714">
+                    <coordinates>-4.897284194444444,41.44371405555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="720">
+                <name>DJI_0046.JPG</name>
+                <description>Image: DJI_0046.JPG
+Latitude: 41.44363902777778
+Longitude: -4.8972581944444435</description>
+                <styleUrl>#721</styleUrl>
+                <Point id="719">
+                    <coordinates>-4.8972581944444435,41.44363902777778,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="725">
+                <name>DJI_0047.JPG</name>
+                <description>Image: DJI_0047.JPG
+Latitude: 41.44357122222222
+Longitude: -4.897232499999999</description>
+                <styleUrl>#726</styleUrl>
+                <Point id="724">
+                    <coordinates>-4.897232499999999,41.44357122222222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="730">
+                <name>DJI_0048.JPG</name>
+                <description>Image: DJI_0048.JPG
+Latitude: 41.44354530555555
+Longitude: -4.897305833333333</description>
+                <styleUrl>#731</styleUrl>
+                <Point id="729">
+                    <coordinates>-4.897305833333333,41.44354530555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="735">
+                <name>DJI_0049.JPG</name>
+                <description>Image: DJI_0049.JPG
+Latitude: 41.44349575
+Longitude: -4.89744625</description>
+                <styleUrl>#736</styleUrl>
+                <Point id="734">
+                    <coordinates>-4.89744625,41.44349575,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="740">
+                <name>DJI_0050.JPG</name>
+                <description>Image: DJI_0050.JPG
+Latitude: 41.44346433333333
+Longitude: -4.8975306666666665</description>
+                <styleUrl>#741</styleUrl>
+                <Point id="739">
+                    <coordinates>-4.8975306666666665,41.44346433333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="745">
+                <name>DJI_0051.JPG</name>
+                <description>Image: DJI_0051.JPG
+Latitude: 41.44341975
+Longitude: -4.897659472222221</description>
+                <styleUrl>#746</styleUrl>
+                <Point id="744">
+                    <coordinates>-4.897659472222221,41.44341975,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="750">
+                <name>DJI_0052.JPG</name>
+                <description>Image: DJI_0052.JPG
+Latitude: 41.44337475
+Longitude: -4.897789333333333</description>
+                <styleUrl>#751</styleUrl>
+                <Point id="749">
+                    <coordinates>-4.897789333333333,41.44337475,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="755">
+                <name>DJI_0053.JPG</name>
+                <description>Image: DJI_0053.JPG
+Latitude: 41.44333122222222
+Longitude: -4.897919611111111</description>
+                <styleUrl>#756</styleUrl>
+                <Point id="754">
+                    <coordinates>-4.897919611111111,41.44333122222222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="760">
+                <name>DJI_0054.JPG</name>
+                <description>Image: DJI_0054.JPG
+Latitude: 41.443301388888884
+Longitude: -4.898006861111111</description>
+                <styleUrl>#761</styleUrl>
+                <Point id="759">
+                    <coordinates>-4.898006861111111,41.443301388888884,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="765">
+                <name>DJI_0055.JPG</name>
+                <description>Image: DJI_0055.JPG
+Latitude: 41.44322455555555
+Longitude: -4.898222055555555</description>
+                <styleUrl>#766</styleUrl>
+                <Point id="764">
+                    <coordinates>-4.898222055555555,41.44322455555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="770">
+                <name>DJI_0056.JPG</name>
+                <description>Image: DJI_0056.JPG
+Latitude: 41.44320933333333
+Longitude: -4.898264861111111</description>
+                <styleUrl>#771</styleUrl>
+                <Point id="769">
+                    <coordinates>-4.898264861111111,41.44320933333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="775">
+                <name>DJI_0057.JPG</name>
+                <description>Image: DJI_0057.JPG
+Latitude: 41.44317788888888
+Longitude: -4.898351138888889</description>
+                <styleUrl>#776</styleUrl>
+                <Point id="774">
+                    <coordinates>-4.898351138888889,41.44317788888888,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="780">
+                <name>DJI_0058.JPG</name>
+                <description>Image: DJI_0058.JPG
+Latitude: 41.44313272222222
+Longitude: -4.898481944444444</description>
+                <styleUrl>#781</styleUrl>
+                <Point id="779">
+                    <coordinates>-4.898481944444444,41.44313272222222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="785">
+                <name>DJI_0059.JPG</name>
+                <description>Image: DJI_0059.JPG
+Latitude: 41.44308758333333
+Longitude: -4.898612444444444</description>
+                <styleUrl>#786</styleUrl>
+                <Point id="784">
+                    <coordinates>-4.898612444444444,41.44308758333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="790">
+                <name>DJI_0060.JPG</name>
+                <description>Image: DJI_0060.JPG
+Latitude: 41.44305722222222
+Longitude: -4.898700194444444</description>
+                <styleUrl>#791</styleUrl>
+                <Point id="789">
+                    <coordinates>-4.898700194444444,41.44305722222222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="795">
+                <name>DJI_0061.JPG</name>
+                <description>Image: DJI_0061.JPG
+Latitude: 41.44300972222222
+Longitude: -4.898828638888888</description>
+                <styleUrl>#796</styleUrl>
+                <Point id="794">
+                    <coordinates>-4.898828638888888,41.44300972222222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="800">
+                <name>DJI_0062.JPG</name>
+                <description>Image: DJI_0062.JPG
+Latitude: 41.44296463888889
+Longitude: -4.898958666666666</description>
+                <styleUrl>#801</styleUrl>
+                <Point id="799">
+                    <coordinates>-4.898958666666666,41.44296463888889,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="805">
+                <name>DJI_0063.JPG</name>
+                <description>Image: DJI_0063.JPG
+Latitude: 41.44291905555555
+Longitude: -4.899090166666666</description>
+                <styleUrl>#806</styleUrl>
+                <Point id="804">
+                    <coordinates>-4.899090166666666,41.44291905555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="810">
+                <name>DJI_0064.JPG</name>
+                <description>Image: DJI_0064.JPG
+Latitude: 41.44288922222222
+Longitude: -4.899176916666666</description>
+                <styleUrl>#811</styleUrl>
+                <Point id="809">
+                    <coordinates>-4.899176916666666,41.44288922222222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="815">
+                <name>DJI_0065.JPG</name>
+                <description>Image: DJI_0065.JPG
+Latitude: 41.44281483333333
+Longitude: -4.899394083333333</description>
+                <styleUrl>#816</styleUrl>
+                <Point id="814">
+                    <coordinates>-4.899394083333333,41.44281483333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="820">
+                <name>DJI_0066.JPG</name>
+                <description>Image: DJI_0066.JPG
+Latitude: 41.44280527777777
+Longitude: -4.899419388888888</description>
+                <styleUrl>#821</styleUrl>
+                <Point id="819">
+                    <coordinates>-4.899419388888888,41.44280527777777,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="825">
+                <name>DJI_0067.JPG</name>
+                <description>Image: DJI_0067.JPG
+Latitude: 41.4427995
+Longitude: -4.899313333333333</description>
+                <styleUrl>#826</styleUrl>
+                <Point id="824">
+                    <coordinates>-4.899313333333333,41.4427995,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="830">
+                <name>DJI_0068.JPG</name>
+                <description>Image: DJI_0068.JPG
+Latitude: 41.44279675
+Longitude: -4.899209527777777</description>
+                <styleUrl>#831</styleUrl>
+                <Point id="829">
+                    <coordinates>-4.899209527777777,41.44279675,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="835">
+                <name>DJI_0069.JPG</name>
+                <description>Image: DJI_0069.JPG
+Latitude: 41.44278772222222
+Longitude: -4.899067611111111</description>
+                <styleUrl>#836</styleUrl>
+                <Point id="834">
+                    <coordinates>-4.899067611111111,41.44278772222222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="840">
+                <name>DJI_0070.JPG</name>
+                <description>Image: DJI_0070.JPG
+Latitude: 41.44277708333333
+Longitude: -4.898925916666666</description>
+                <styleUrl>#841</styleUrl>
+                <Point id="839">
+                    <coordinates>-4.898925916666666,41.44277708333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="845">
+                <name>DJI_0071.JPG</name>
+                <description>Image: DJI_0071.JPG
+Latitude: 41.44277708333333
+Longitude: -4.898925916666666</description>
+                <styleUrl>#846</styleUrl>
+                <Point id="844">
+                    <coordinates>-4.898925916666666,41.44277708333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="850">
+                <name>DJI_0072.JPG</name>
+                <description>Image: DJI_0072.JPG
+Latitude: 41.442806
+Longitude: -4.898833944444444</description>
+                <styleUrl>#851</styleUrl>
+                <Point id="849">
+                    <coordinates>-4.898833944444444,41.442806,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="855">
+                <name>DJI_0073.JPG</name>
+                <description>Image: DJI_0073.JPG
+Latitude: 41.44277236111111
+Longitude: -4.898820555555555</description>
+                <styleUrl>#856</styleUrl>
+                <Point id="854">
+                    <coordinates>-4.898820555555555,41.44277236111111,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="860">
+                <name>DJI_0074.JPG</name>
+                <description>Image: DJI_0074.JPG
+Latitude: 41.442799638888886
+Longitude: -4.898724194444444</description>
+                <styleUrl>#861</styleUrl>
+                <Point id="859">
+                    <coordinates>-4.898724194444444,41.442799638888886,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="865">
+                <name>DJI_0075.JPG</name>
+                <description>Image: DJI_0075.JPG
+Latitude: 41.44283488888889
+Longitude: -4.898634805555555</description>
+                <styleUrl>#866</styleUrl>
+                <Point id="864">
+                    <coordinates>-4.898634805555555,41.44283488888889,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="870">
+                <name>DJI_0076.JPG</name>
+                <description>Image: DJI_0076.JPG
+Latitude: 41.44288144444444
+Longitude: -4.898503361111111</description>
+                <styleUrl>#871</styleUrl>
+                <Point id="869">
+                    <coordinates>-4.898503361111111,41.44288144444444,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="875">
+                <name>DJI_0077.JPG</name>
+                <description>Image: DJI_0077.JPG
+Latitude: 41.44292761111111
+Longitude: -4.898374638888888</description>
+                <styleUrl>#876</styleUrl>
+                <Point id="874">
+                    <coordinates>-4.898374638888888,41.44292761111111,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="880">
+                <name>DJI_0078.JPG</name>
+                <description>Image: DJI_0078.JPG
+Latitude: 41.44295702777777
+Longitude: -4.898288055555555</description>
+                <styleUrl>#881</styleUrl>
+                <Point id="879">
+                    <coordinates>-4.898288055555555,41.44295702777777,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="885">
+                <name>DJI_0079.JPG</name>
+                <description>Image: DJI_0079.JPG
+Latitude: 41.443004055555555
+Longitude: -4.898148277777778</description>
+                <styleUrl>#886</styleUrl>
+                <Point id="884">
+                    <coordinates>-4.898148277777778,41.443004055555555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="890">
+                <name>DJI_0080.JPG</name>
+                <description>Image: DJI_0080.JPG
+Latitude: 41.443037222222216
+Longitude: -4.898053277777778</description>
+                <styleUrl>#891</styleUrl>
+                <Point id="889">
+                    <coordinates>-4.898053277777778,41.443037222222216,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="895">
+                <name>DJI_0081.JPG</name>
+                <description>Image: DJI_0081.JPG
+Latitude: 41.44308352777777
+Longitude: -4.897923166666666</description>
+                <styleUrl>#896</styleUrl>
+                <Point id="894">
+                    <coordinates>-4.897923166666666,41.44308352777777,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="900">
+                <name>DJI_0082.JPG</name>
+                <description>Image: DJI_0082.JPG
+Latitude: 41.443129694444444
+Longitude: -4.897792777777777</description>
+                <styleUrl>#901</styleUrl>
+                <Point id="899">
+                    <coordinates>-4.897792777777777,41.443129694444444,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="905">
+                <name>DJI_0083.JPG</name>
+                <description>Image: DJI_0083.JPG
+Latitude: 41.44316133333333
+Longitude: -4.897701083333333</description>
+                <styleUrl>#906</styleUrl>
+                <Point id="904">
+                    <coordinates>-4.897701083333333,41.44316133333333,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="910">
+                <name>DJI_0084.JPG</name>
+                <description>Image: DJI_0084.JPG
+Latitude: 41.44321127777778
+Longitude: -4.8975568888888885</description>
+                <styleUrl>#911</styleUrl>
+                <Point id="909">
+                    <coordinates>-4.8975568888888885,41.44321127777778,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="915">
+                <name>DJI_0085.JPG</name>
+                <description>Image: DJI_0085.JPG
+Latitude: 41.443242722222216
+Longitude: -4.897466111111111</description>
+                <styleUrl>#916</styleUrl>
+                <Point id="914">
+                    <coordinates>-4.897466111111111,41.443242722222216,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="920">
+                <name>DJI_0086.JPG</name>
+                <description>Image: DJI_0086.JPG
+Latitude: 41.44329113888889
+Longitude: -4.897327722222221</description>
+                <styleUrl>#921</styleUrl>
+                <Point id="919">
+                    <coordinates>-4.897327722222221,41.44329113888889,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="925">
+                <name>DJI_0087.JPG</name>
+                <description>Image: DJI_0087.JPG
+Latitude: 41.443323944444444
+Longitude: -4.897232666666667</description>
+                <styleUrl>#926</styleUrl>
+                <Point id="924">
+                    <coordinates>-4.897232666666667,41.443323944444444,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="929">
+            <Style id="934">
+                <LineStyle id="935">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+                <PolyStyle id="936">
+                    <color>3300ff00</color>
+                    <colorMode>normal</colorMode>
+                    <fill>1</fill>
+                    <outline>1</outline>
+                </PolyStyle>
+            </Style>
+            <name>Approximate Flight Area Boundary</name>
+            <Placemark id="931">
+                <name>Original Flight Area - 40% Larger</name>
+                <description>Original camera-position boundary enlarged by 40% in width and height about its centroid. This is an approximate viewing boundary, not a surveyed farm boundary.</description>
+                <styleUrl>#934</styleUrl>
+                <Polygon id="930">
+                    <outerBoundaryIs>
+                        <LinearRing id="932">
+                            <coordinates>-4.89900826,41.44255382,0 -4.89915576,41.44256043,0 -4.89984662,41.44259990,0 -4.90019355,41.44316056,0 -4.89990111,41.44326576,0 -4.89700750,41.44428989,0 -4.89687991,41.44397762,0 -4.89678498,41.44367222,0 -4.89678521,41.44332603,0 -4.89887335,41.44259201,0 -4.89900826,41.44255382,0</coordinates>
+                        </LinearRing>
+                    </outerBoundaryIs>
+                </Polygon>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Paddy Flowering Stage Boundary</name>
+    <Placemark>
+      <name>Flight Coverage Convex Hull (+Footprint Buffer)</name>
+      <description>Derived from 1920 GPS-tagged images in Extracted_F2_07_Flowering_Stage (Lat 16.439379 to 16.440868, Lon 80.703108 to 80.704222)</description>
+      <Style>
+        <LineStyle>
+          <color>ff00ff00</color>
+          <width>3</width>
+        </LineStyle>
+        <PolyStyle>
+          <color>3300ff00</color>
+        </PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              80.70301637,16.43950590,0
+              80.70301524,16.43946759,0
+              80.70301533,16.43946702,0
+              80.70303837,16.43944111,0
+              80.70318943,16.43937608,0
+              80.70335237,16.43932370,0
+              80.70353893,16.43927027,0
+              80.70365765,16.43925945,0
+              80.70416527,16.44015516,0
+              80.70417881,16.44019565,0
+              80.70419115,16.44023528,0
+              80.70421309,16.44031088,0
+              80.70422265,16.44034822,0
+              80.70423175,16.44038429,0
+              80.70430402,16.44066126,0
+              80.70430382,16.44066183,0
+              80.70422383,16.44080499,0
+              80.70419309,16.44081968,0
+              80.70377087,16.44098807,0
+              80.70377062,16.44098788,0
+              80.70303033,16.43953956,0
+              80.70301637,16.43950590,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>
